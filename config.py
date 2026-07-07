@@ -5,6 +5,5 @@ KEYS_DIR = BASE_DIR / "keys"
 
 WEBHOOK_URL = (
     "https://script.google.com/macros/s/"
-    "AKfycbyJ2P25lj8Ro68LeUqTFHrcZgIK-357QEHXu_Av-FQAlR4F9_Di_gbLZgQiqDOOr12vAw/exec"
-    
+    "AKfycbwIy1QAac-dQJTs6vKReJp5evx7FlWM1SSXeXdL0ZupHBQ8jdqG3OAYXco_PrPhuirt4g/exec"
 )
