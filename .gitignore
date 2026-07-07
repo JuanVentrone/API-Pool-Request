@@ -1,10 +1,10 @@
 keys/**/*
 !keys/**/example.json
 
-config.py
 
 __pycache__/
 *.py[cod]
 .env
 .venv/
 venv/
+config.py
